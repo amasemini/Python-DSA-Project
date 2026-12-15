@@ -37,7 +37,7 @@ Python-DSA-Project/
 ├── sorting.py            # QuickSort algorithm (Sort by Name & Sort by ID)
 ├── Project_Report.pdf    # Detailed system documentation & test screenshots
 └── README.md             # Project overview and setup instructions
-
+```
 
 ## 🛠️ How to Run the Project
 

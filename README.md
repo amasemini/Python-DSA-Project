@@ -42,7 +42,7 @@ Python-DSA-Project/
 ## 🛠️ How to Run the Project
 
 1. Prerequisites: Make sure you have Python 3.x installed on your computer (tkinter comes pre-installed with standard Python).
-2. Clone the repository: git clone https://github.com
+2. Clone the repository: [git clone https://github.com](https://github.com/amasemini/Python-DSA-Project.git)
 3. Navigate to the project folder: cd Python-DSA-Project
 4. Run the application: python myapp.py
 
